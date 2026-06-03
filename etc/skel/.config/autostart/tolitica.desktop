@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Exec=/opt/tolitica/tolitica
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+Name=Tolitica
+Comment=Tolitica Xray Assistant
+Icon=/usr/share/icons/Xray-Custom-Icons/tolitica-icon.png

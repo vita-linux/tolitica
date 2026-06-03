@@ -1,0 +1,20 @@
+[Unit]
+Description=Xray Partition Mounter Helper
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/etc/xray/tolitica/automount
+Environment="PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+MountFlags=shared
+ExecStart=/etc/xray/tolitica/automount/xray_mounter_helper
+Restart=always
+
+
+# Basic security hardening options:
+#PrivateTmp=true
+#NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

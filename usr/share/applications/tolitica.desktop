@@ -1,0 +1,19 @@
+[Desktop Entry]
+Categories=Utility;
+Comment[en_US]=
+Comment=
+Exec=/opt/tolitica/tolitica
+GenericName[en_US]=
+GenericName=
+Icon=/usr/share/icons/Xray-Custom-Icons/tolitica-icon.png
+MimeType=
+Name[en_US]=Tolitica
+Name=Tolitica
+Path=
+PrefersNonDefaultGPU=false
+StartupNotify=true
+Terminal=false
+TerminalOptions=
+Type=Application
+X-KDE-SubstituteUID=false
+X-KDE-Username=
